@@ -29,7 +29,7 @@
 <p style="font-size: 14px; color: rgb(38, 38, 38); line-height: 24px; letter-spacing: 0.05em; outline-style: none; overflow-wrap: break-word; margin: 0px;">Add the following declaration into file AndroidManifest.xml in the project:<br></p>
 
 <div data-card-type="block" data-lake-card="codeblock" id="H6rXs"><div class="lake-codeblock-content" style="border: 1px solid rgb(232, 232, 232); max-width: 750px; color: rgb(38, 38, 38); margin: 0px; padding: 0px; background: rgb(249, 249, 249);"><div class="" style="color: rgb(89, 89, 89); margin: 0px; padding: 16px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);">
-<img src= 'https://lh3.googleusercontent.com/hcUklEOzD1MYIJ7QThB9kdg2qCEXDQfzyg6JswpGuHHqLymX-jRzdOsfLWrcEHyg_mKTlpHfwsVBK2iVL7g_7aS7wAg3uqDhyHlrRx3lPMSR9QU3ZygpBejXc4ffkj62Pji_dI23j8wzansj-p11-6U8shgYibC3XBabCWaRbYe8tBZd52cMjf4ozXVtELZg-aWadQZrSwUkNP1UdsNWPxYdBq2CBKmbJopqsI2fsQCK-ijDNnHPSXAo7QQciom5XtLzZ618AyjU8flD7lcj5oIPhJcEaCcrKQGm6t8xJhJepWiSgBiu8jQHiubgWro16cBh-B6ACZU3RTB-SkqK99PArqC5IGDg9aoJOwICgTXWMZHyO1byzqO3dI5dDCJe33xb0wfbouQGPs-TC9H-Yp3KtkunBWrQ36wovr6gSuZ_tH6XJCnJE2tzvo7LtyVAvAmGcs9bSV6XF4TeFA_D0xwKXAWY8W5RiNhffs6x95cnODMVANM6AusJzTNb1m0_ivz1-Nm-CCnSXShlbfb2J4RRvDjqn96a57MSFpkgLFL9QhTdkgbOM-RFg1F3L3eGJMBVOmGLTUM_-37rq_jxn9imn-QZW1zvGm6AuGVUtrlUzvBxMkU3IXyZ2dQ=w1920-h942'/>
+
 <pre class="cm-s-default" style="color: rgb(89, 89, 89); margin: 0px; padding: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);">
         
         <meta-data
