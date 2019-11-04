@@ -62,7 +62,7 @@
 
 
 <tr style="height: 33px;"><td style="color: rgb(0, 0, 0); font-size: 14px; white-space: normal; overflow-wrap: break-word; border: 1px solid rgb(217, 217, 217); padding: 4px 8px; cursor: default;">ic_logo</td>
-<td style="color: rgb(0, 0, 0);  font-size: 14px; white-space: normal; overflow-wrap: break-word; border: 1px solid rgb(217, 217, 217); padding: 4px 8px; cursor: default;">file/required</td>
+<td style="color: rgb(0, 0, 0);  font-size: 14px; white-space: normal; overflow-wrap: break-word; border: 1px solid rgb(217, 217, 217); padding: 4px 8px; cursor: default;">resource/required</td>
 <td style="font-size: 14px; white-space: normal; overflow-wrap: break-word; border: 1px solid rgb(217, 217, 217); padding: 4px 8px; cursor: default;">logo display in sdk</td></tr>
 
 <tr style="height: 33px;"><td style="color: rgb(0, 0, 0); font-size: 14px; white-space: normal; overflow-wrap: break-word; border: 1px solid rgb(217, 217, 217); padding: 4px 8px; cursor: default;">isSandbox</td>
