@@ -29,7 +29,7 @@
 <p style="font-size: 14px; color: rgb(38, 38, 38); line-height: 24px; letter-spacing: 0.05em; outline-style: none; overflow-wrap: break-word; margin: 0px;">Add the following declaration into file AndroidManifest.xml in the project:<br></p>
 
 <div data-card-type="block" data-lake-card="codeblock" id="H6rXs"><div class="lake-codeblock-content" style="border: 1px solid rgb(232, 232, 232); max-width: 750px; color: rgb(38, 38, 38); margin: 0px; padding: 0px; background: rgb(249, 249, 249);"><div class="" style="color: rgb(89, 89, 89); margin: 0px; padding: 16px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);">
-<img src= 'https://drive.google.com/file/d/1lt7iSvoWZ0LED3dmU84gWDWf2JZXMixL/view?usp=drive_open'/>
+<img src= 'https://lh3.googleusercontent.com/SQ9Fd-dnHW0Q9rYvY9Oni4DknOFn7vLT4ocu9654VoDap7Asf1rzW_8pIc8a9QZQGIua7bmWw8BBMrbjM_cw=w1920-h942-rw'/>
 <pre class="cm-s-default" style="color: rgb(89, 89, 89); margin: 0px; padding: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);">
 <meta-data
             android:name="com.iguama.client_id"
